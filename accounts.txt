@@ -1,0 +1,2 @@
+{"name":"Ata","surname":"Sesli","email":"atasesli05@gmail.com","password":"ata@1234"}
+{"name":"Elif","surname":"Demir","email":"elifd1emir@gmail.com","password":"123456"}
