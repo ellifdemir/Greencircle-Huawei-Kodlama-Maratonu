@@ -1,0 +1,21 @@
+# Ignore functions folder (excluded from image)
+app/functions
+
+# Python cache and environment
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+env
+venv
+ENV
+
+# Git
+.git
+.gitignore
+
+# VS Code
+.vscode
+
+# OS
+.DS_Store
